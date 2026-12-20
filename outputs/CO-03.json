@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "US 101, N OF SR 107 STABILIZE SLOPE",
+    "confidence": 0.751
+  },
+  "contract_number": {
+    "value": "009430",
+    "confidence": 0.819
+  },
+  "change_order_number": {
+    "value": "2",
+    "confidence": 0.819
+  },
+  "date": {
+    "value": "2019-10-14",
+    "confidence": 0.793
+  },
+  "requested_by": {
+    "value": "Engineer",
+    "confidence": 0.694
+  },
+  "description": {
+    "value": "Provides compensation for additional effort associated with loose rip rap obstructions encountered during shaft drilling, plus schedule recovery with guaranteed completion of the shaft work by October 31, 2019 and the embankment by November 5, 2019.",
+    "confidence": 0.765
+  },
+  "amount": {
+    "value": 780000.0,
+    "confidence": 0.807
+  },
+  "schedule_impact_days": {
+    "value": 20,
+    "confidence": 0.802
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.737
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

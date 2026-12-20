@@ -1,0 +1,42 @@
+{
+  "project_name": {
+    "value": "RFB 2023-144 Plaza Building Chiller Replacement",
+    "confidence": 0.833
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.883
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2024-05-14",
+    "confidence": 0.943
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.433
+  },
+  "description": {
+    "value": "Combines PCO-01 to PCO-04: relocates the Easy Water System from the roof to the basement, relocates valves to Chiller-3 so it can run until Chiller 2 is operational, freezes the heating water lines because the existing valves are defective, and extends the contract time for additional chiller testing.",
+    "confidence": 0.9
+  },
+  "amount": {
+    "value": -18542.0,
+    "confidence": 0.957
+  },
+  "schedule_impact_days": {
+    "value": 90,
+    "confidence": 0.89
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.773
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "low confidence in requested_by: None (0.433)"
+  ]
+}

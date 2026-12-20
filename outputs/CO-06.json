@@ -1,0 +1,44 @@
+{
+  "project_name": {
+    "value": "Active Adult Center",
+    "confidence": 0.807
+  },
+  "contract_number": {
+    "value": "24-102",
+    "confidence": 0.773
+  },
+  "change_order_number": {
+    "value": "6",
+    "confidence": 0.819
+  },
+  "date": {
+    "value": "2024-09-27",
+    "confidence": 0.779
+  },
+  "requested_by": {
+    "value": "Bill Dewees",
+    "confidence": 0.51
+  },
+  "description": {
+    "value": "PR-05 parking area changes (materials and labor): additional excavation, paving, concrete, landscaping, surveying and Dewees labor, plus markup, for the northeast parking area.",
+    "confidence": 0.722
+  },
+  "amount": {
+    "value": 77583.0,
+    "confidence": 0.409
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.833
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.745
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "cost_lines_dont_add_up: the cost lines add up to 78,043.00, but their stated total is 77,583.00",
+    "low confidence in requested_by: 'Bill Dewees' (0.51)",
+    "low confidence in amount: 77583.0 (0.409)"
+  ]
+}

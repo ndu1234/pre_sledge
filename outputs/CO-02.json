@@ -1,0 +1,43 @@
+{
+  "project_name": {
+    "value": "24-216 Bridge 158",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.9
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.97
+  },
+  "date": {
+    "value": "2026-10-16",
+    "confidence": 0.95
+  },
+  "requested_by": {
+    "value": "Hoosier Pride Excavating Inc.",
+    "confidence": 0.667
+  },
+  "description": {
+    "value": "Bridge replacement contract adjusted for quantity overruns and underruns (final field-measured quantities, unused items) and an added line for a guardrail design issue, for a net decrease in contract price.",
+    "confidence": 0.85
+  },
+  "amount": {
+    "value": -17180.23,
+    "confidence": 0.485
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.91
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.79
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "totals_dont_add_up: contract sum before (676,835.23) + amount (-17,180.23) = 659,655.00, but the document says the new sum is 643,655.00",
+    "low confidence in amount: -17180.23 (0.485)"
+  ]
+}

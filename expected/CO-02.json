@@ -1,0 +1,17 @@
+{
+  "project_name": [
+    "24-216 Bridge 158",
+    "Bridge 158"
+  ],
+  "contract_number": null,
+  "change_order_number": "1",
+  "date": "2026-10-16",
+  "requested_by": [
+    "Hoosier Pride Excavating Inc.",
+    "Dustin Bewley"
+  ],
+  "description": "Adjust the bridge replacement contract for quantity overruns and underruns and a guardrail design error.",
+  "amount": -17180.23,
+  "schedule_impact_days": 0,
+  "approval_status": "pending"
+}

@@ -1,0 +1,18 @@
+{
+  "project_name": [
+    "RFB 2023-144 Plaza Building Chiller Replacement",
+    "Plaza Building Chiller Replacement",
+    "Tarrant County Plaza Chiller Replacement"
+  ],
+  "contract_number": null,
+  "change_order_number": "1",
+  "date": "2024-05-14",
+  "requested_by": [
+    null,
+    "Endur Contractors LLC"
+  ],
+  "description": "Combines PCO-01 to PCO-04: relocate the Easy Water System to the basement, relocate valves to Chiller-3 during the swap, freeze heating water lines where valves are defective, and extend contract time for added chiller testing.",
+  "amount": -18542.0,
+  "schedule_impact_days": 90,
+  "approval_status": "pending"
+}

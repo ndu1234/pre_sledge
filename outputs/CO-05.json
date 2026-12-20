@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "SR 530 Utility Crossing",
+    "confidence": 0.963
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.9
+  },
+  "change_order_number": {
+    "value": "2",
+    "confidence": 0.97
+  },
+  "date": {
+    "value": "2025-11-05",
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.833
+  },
+  "description": {
+    "value": "Adds Washington State Sales Tax (WSST) that was omitted from the price of the additional work in Change Order #1.",
+    "confidence": 0.95
+  },
+  "amount": {
+    "value": 1097.27,
+    "confidence": 0.963
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.943
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.802
+  },
+  "needs_review": false,
+  "review_reasons": []
+}
